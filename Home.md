@@ -33,6 +33,8 @@ http://www.viko.net/en/
 
 https://codepen.io/keithclark/pen/JycFw
 
+[Scroll Activated Animation](https://www.youtube.com/watch?v=RY5ZAUtrlaM)
+
 Parallax:
 
 http://www.html5rocks.com/en/tutorials/speed/parallax/
