@@ -35,6 +35,8 @@ https://codepen.io/keithclark/pen/JycFw
 
 [Scroll Activated Animation](https://www.youtube.com/watch?v=RY5ZAUtrlaM)
 
+Curtain reveal footer: https://www.thecssninja.com/css/reveal-effect
+
 Parallax:
 
 http://www.html5rocks.com/en/tutorials/speed/parallax/
